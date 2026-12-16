@@ -1,26 +1,40 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Primary brand color. Used for hero sections, navbar, footer and major backgrounds. */
+  --color-deep-navy: #0B1730;
+
+  /* Secondary dark shade. Used for alternate backgrounds, panels and section highlights. */
+  --color-navy-blue: #142544;
+
+  /* Primary accent color. Used for CTA buttons, highlighted text, icons and important elements. */
+  --color-electric-lime: #C5F36B;
+
+  /* Lighter accent shade. Used for hover effects, subtle highlights and decorative elements. */
+  --color-soft-lime: #DDF5A9;
+
+  /* Light background color. Used for alternate sections and page backgrounds. */
+  --color-off-white: #F5F7FA;
+
+  /* Surface color. Used for cards, containers and readable text on dark backgrounds. */
+  --color-pure-white: #FFFFFF;
+
+  /* Secondary text color. Used for descriptions, captions, subtitles and muted content. */
+  --color-slate-grey: #94A3B8;
+
+  /* Primary text color on light backgrounds. Used for headings and body content. */
+  --color-dark-text: #172033;
+
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-deep-navy);
+  color: var(--color-pure-white);
+  font-family: var(--font-sans);
 }
