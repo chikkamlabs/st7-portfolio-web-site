@@ -123,7 +123,7 @@ export default function Header() {
               />
             </div>
             <span className="font-display font-bold text-sm sm:text-base lg:text-lg tracking-tight text-pure-white whitespace-nowrap shrink-0">
-              ST7 Group of Companies
+              ST7 Group
             </span>
           </a>
 

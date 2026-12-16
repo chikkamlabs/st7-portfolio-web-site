@@ -104,14 +104,10 @@ export default function Hero() {
           </motion.div>
         </AnimatePresence>
 
-        {/* Measured Contrast Scrim */}
+        {/* Subtle Neutral Dark Overlay */}
         <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-deep-navy/85 via-deep-navy/65 to-deep-navy/95"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-deep-navy/80 via-deep-navy/40 to-transparent"
+        aria-hidden="true"
+        className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/90 to-transparent"
         />
       </div>
 
