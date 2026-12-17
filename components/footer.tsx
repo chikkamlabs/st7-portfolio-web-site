@@ -114,7 +114,7 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-slate-grey">
               <li className="flex items-start gap-2.5">
                 <MapPin className="h-4 w-4 text-electric-lime shrink-0 mt-0.5" />
-                <span>Corporate Headquarters, Bengaluru, India</span>
+                <span>Limda, Waghodia, Vadodara, Gujarat 391760</span>
               </li>
               <li>
                 <a
@@ -122,7 +122,7 @@ export default function Footer() {
                   className="inline-flex items-center gap-2.5 hover:text-pure-white transition-colors"
                 >
                   <Mail className="h-4 w-4 text-electric-lime shrink-0" />
-                  <span>info@st7group.com</span>
+                  <span>st7groupofcompanies@gmail.com</span>
                 </a>
               </li>
               <li>
@@ -131,7 +131,7 @@ export default function Footer() {
                   className="inline-flex items-center gap-2.5 hover:text-pure-white transition-colors tabular-nums"
                 >
                   <Phone className="h-4 w-4 text-electric-lime shrink-0" />
-                  <span>+91 80 0000 0007</span>
+                  <span>7901000440</span>
                 </a>
               </li>
               <li>
